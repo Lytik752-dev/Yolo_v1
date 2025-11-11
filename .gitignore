@@ -1,0 +1,6 @@
+/data
+/voc
+/samples
+/__pycache__
+*.pth
+main
